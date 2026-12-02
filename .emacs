@@ -107,11 +107,6 @@
           '(lambda ()
            (ibuffer-switch-to-saved-filter-groups "home")))
 
-;; Theme: "tsdh-dark" "tango-dark"
-(condition-case nil
-    (load-theme 'tango-dark t)
-  (error (message "Warning: tango-dark theme not found")))
-
 ;; Set default font. (Move cursor to font)M-x describe-char
 (cond
  ((string-equal system-type "windows-nt") ; Microsoft Windows
